@@ -109,3 +109,7 @@ Every symptom points at the GPU: a frozen window, a ghosted frame, a hung render
 ---
 
 **Author:** Huthaifa Foudeh — Mechanical Engineering, Robotics & Autonomous Systems
+
+## License
+
+[MIT](LICENSE)
